@@ -1,0 +1,12 @@
+<usereventscript scriptid="customscript_set_so_memo_ue">
+  <name>Set SO Memo UE</name>
+  <scriptfile>[/SuiteScripts/set_so_memo_ue.js]</scriptfile>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeploy_set_so_memo_ue">
+      <isdeployed>T</isdeployed>
+      <loglevel>DEBUG</loglevel>
+      <recordtype>SALESORDER</recordtype>
+      <status>RELEASED</status>
+    </scriptdeployment>
+  </scriptdeployments>
+</usereventscript>
